@@ -1,6 +1,6 @@
 # Customer Service Ontology Lab · 客服本体与 Agent 架构实验室
 
-[![CI](https://github.com/hyperMoss/customer-service-ontology-lab/actions/workflows/test.yml/badge.svg)](https://github.com/hyperMoss/customer-service-ontology-lab/actions/workflows/test.yml)
+[![CI](https://github.com/hyperMoss/coustomer-service-ontology-lab/actions/workflows/test.yml/badge.svg)](https://github.com/hyperMoss/coustomer-service-ontology-lab/actions/workflows/test.yml)
 
 > 对照 [`hyperMoss/anker-OntoCare`](https://github.com/hyperMoss/anker-OntoCare) 和 [`hyperMoss/anker-haike`](https://github.com/hyperMoss/anker-haike) 的**独立教学项目**。包含互动课件、源码阅读路线以及可以运行和测试的最小业务内核。**非官方 Anker 产品，非生产客服系统，不执行任何真实退款/换货。**
 
